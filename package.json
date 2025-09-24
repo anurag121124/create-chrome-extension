@@ -1,0 +1,52 @@
+{
+  "name": "@anuragsingh12/create-chrome-extension",
+  "version": "1.0.1",
+  "description": "NPX CLI tool for generating Chrome extension boilerplate with React/Vue support",
+  "main": "index.js",
+  "bin": {
+    "create-chrome-extension": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "jest",
+    "dev": "node bin/cli.js",
+    "build": "echo 'No build step required'",
+    "prepublishOnly": "echo 'Skipping tests for now'"
+  },
+  "keywords": [
+    "chrome-extension",
+    "boilerplate",
+    "generator",
+    "cli",
+    "react",
+    "vue",
+    "typescript",
+    "npx"
+  ],
+  "author": "Anurag Singh anuragsingh121124@gmail.com",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^9.4.1",
+    "inquirer": "^8.2.5",
+    "fs-extra": "^11.1.1",
+    "mustache": "^4.2.0",
+    "ora": "^5.4.1",
+    "validate-npm-package-name": "^5.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.5.0",
+    "@types/jest": "^29.5.1",
+    "eslint": "^8.40.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anurag121124/create-chrome-extension.git"
+  },
+  "bugs": {
+    "url": "https://github.com/anurag121124/create-chrome-extension/issues"
+  },
+  "homepage": "https://github.com/anurag121124/create-chrome-extension#readme"
+}
