@@ -1,0 +1,26 @@
+{
+  "appName": {
+    "message": "{{name}}",
+    "description": "The name of the application"
+  },
+  "appDescription": {
+    "message": "{{description}}",
+    "description": "The description of the application"
+  },
+  "popupTitle": {
+    "message": "{{name}}",
+    "description": "Title shown in the popup"
+  },
+  "optionsTitle": {
+    "message": "Options",
+    "description": "Title for the options page"
+  },
+  "enabled": {
+    "message": "Enabled",
+    "description": "Label for enabled state"
+  },
+  "disabled": {
+    "message": "Disabled",
+    "description": "Label for disabled state"
+  }
+}

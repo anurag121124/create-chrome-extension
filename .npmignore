@@ -1,0 +1,10 @@
+coverage/
+tests/
+test-extension/
+test-vue-extension/
+*.test.js
+.env
+.eslintrc.js
+jest.config.js
+.DS_Store
+node_modules/
